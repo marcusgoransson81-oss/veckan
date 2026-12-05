@@ -1,6 +1,6 @@
 {
- "uppdaterad": "2026-11-29",
- "uppdaterad_tid": "2026-11-29T19:35",
+ "uppdaterad": "2026-12-05",
+ "uppdaterad_tid": "2026-12-05T08:28",
  "vecka": 49,
  "rubrik": [
   {
@@ -15,7 +15,7 @@
  "hej": [
   {
    "till": "2026-12-06",
-   "text": "Grammatikprovet i svenska är gjort, bra jobbat! Nu är det franska: provet på kapitel 2 är {dag:2026-12-07}, och nu står det både i klasskalendern och i planeringen. Ta lite varje dag: verben pouvoir, vouloir och finir, le, la och les, ordningstalen och glosorna. Nytt den här veckan: en knapp på provkortet som kopierar en prompt till Gemini, så att du kan öva att prata franska."
+   "text": "Franskaprovet är {dag:2026-12-07}. I helgen räcker det med ett lugnt genrep utan bok och att säga verben och några meningar med le, la och les högt. Gemini-knappen på provkortet är ett bra sätt att öva prata. Nytt den här veckan: ett brev i svenska som ska in fre 11/12, och en presentation om Jamaica i engelska."
   },
   {
    "fran": "2026-12-07",
@@ -24,16 +24,16 @@
   },
   {
    "fran": "2026-12-08",
-   "text": "Franskaprovet är gjort, bra kämpat! Skriv några rader i rutan Efter provet när du fått tillbaka det. Nu är det inga fler prov före jullovet enligt det som finns utlagt."
+   "text": "Franskaprovet är gjort, bra kämpat! Skriv några rader i rutan Efter provet när du fått tillbaka det. Nu är det brevet i svenska som ska in fre 11/12, och du har redan skrivit en bra bit."
   }
  ],
  "nytt": [
-  "Kemi: bra att du skrev i rutan Efter provet! Du såg själv att det var att para ihop joner som gick sämst. Repetitionspasset ons 2/12 är till för just det.",
-  "Franska: provet på kapitel 2 mån 7/12 står nu också i klasskalendern (Prov chap. 2abc). Det är oklart om det blir en muntlig del.",
-  "Franska: planeringen har lagt till ordningstal (premier, deuxième …) på lektionen tor 26/11. De finns nu med på provkortet.",
-  "Nytt: knappar som kopierar en färdig prompt till Gemini, för att öva att prata franska (provkortet) och engelska (The survival challenge).",
-  "Svenska: grammatikprovet var fre 27/11. Skriv i rutan Efter provet när du fått tillbaka det.",
-  "Hemkunskap grupp 1 tis 1/12 enligt klasskalendern, men Edlevo visar ingen lektion efter NO den dagen. Kolla med läraren."
+  "Svenska: ny uppgift Skriv ett brev (brev till en ny elev), inlämning fre 11/12. Du har redan kommit en bra bit.",
+  "Engelska: presentation om ett engelsktalande land. Du, Wilmer och Alex har Jamaica. 2–5 minuter med PowerPoint. Inget datum än.",
+  "SO: läraren har lagt ut instuderingsfrågor med svar om franska revolutionen, amerikanska frihetskriget och industrialismen. Inget provdatum står någonstans, se Frågor till läraren.",
+  "Svenska: nytt material Skapa egna ord (paruppgift), utan datum.",
+  "Franska: provet är fortfarande mån 7/12 enligt både klasskalendern och planeringen.",
+  "Matte: bra att du skrev i rutan Efter provet! Du skrev att det var slarvfel, så kontrollrutinen är värd att träna på igen."
  ],
  "fokus": [
   {
@@ -48,9 +48,16 @@
    "text": "Skriv några rader i rutan Efter provet när du fått tillbaka det. En kort repetition på det du missade ligger fre 11/12."
   },
   {
-   "ikon": "🏝️",
-   "titel": "Engelska: The survival challenge",
-   "text": "Överlevnadsplanen har inget datum än. Prata igenom dina idéer med Gemini-knappen längre ner innan du skriver, då går skrivandet lättare."
+   "fran": "2026-12-05",
+   "till": "2026-12-11",
+   "ikon": "✉️",
+   "titel": "Svenska: brevet till en ny elev",
+   "text": "Inlämning fre 11/12. Läs igenom det du skrivit högt, kolla att det hänger ihop och att stavningen stämmer, och lämna in i Classroom."
+  },
+  {
+   "ikon": "🇯🇲",
+   "titel": "Engelska: presentation om Jamaica",
+   "text": "Med Wilmer och Alex, 2–5 minuter med PowerPoint. Inget datum än. Dela upp frågorna i gruppen tidigt, och öva att säga din del högt med Gemini-knappen längre ner."
   }
  ],
  "tempo": [
@@ -58,13 +65,13 @@
    "v": 49,
    "niva": 2,
    "etikett": "Franska",
-   "vad": "Förbered franskaprovet, genrep tor 3/12"
+   "vad": "Förbered franskaprovet"
   },
   {
    "v": 50,
    "niva": 2,
-   "etikett": "Franska",
-   "vad": "Prov kapitel 2 mån 7/12"
+   "etikett": "Franska + brev",
+   "vad": "Prov kapitel 2 mån 7/12, brevet in fre 11/12"
   },
   {
    "v": 51,
@@ -515,6 +522,11 @@
     {
      "amne": "Engelska",
      "vad": "The survival challenge: prata igenom din plan med Gemini-knappen och skriv några stödord"
+    },
+    {
+     "amne": "Svenska",
+     "vad": "Brevet till en ny elev: läs igenom det högt och fyll på där något saknas",
+     "lank": "https://classroom.google.com/c/MTYyNzE3MDM3NTUy/a/MTYyODgzNDY5MDg5/details"
     }
    ]
   },
@@ -530,6 +542,16 @@
      "amne": "SO",
      "vad": "Franska revolutionen: gör quizet i Classroom och skriv ner tre fakta till grupparbetet",
      "lank": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODU4NTkyMTkx/details"
+    },
+    {
+     "amne": "Svenska",
+     "vad": "Lämna in brevet i Classroom (inlämning fre 11/12)",
+     "lank": "https://classroom.google.com/c/MTYyNzE3MDM3NTUy/a/MTYyODgzNDY5MDg5/details"
+    },
+    {
+     "amne": "SO",
+     "vad": "Läs instuderingsfrågorna med svar om franska revolutionen, de hör ihop med ditt grupparbete",
+     "lank": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODc3MjM5Mzg5/details"
     }
    ]
   },
@@ -538,14 +560,16 @@
    "tid": "08.20–14.35",
    "ta_med": [],
    "skola": [
-    "Luciafirande i matsalen kl. 9.30"
+    "Luciafirande i matsalen kl. 9.30",
+    "Svenska: inlämning Skriv ett brev"
    ],
    "plugg": [
     {
      "amne": "Svenska",
      "vad": "Kort repetition: ett NotebookLM-quiz på det du missade på grammatikprovet"
     }
-   ]
+   ],
+   "viktig": true
   }
  ],
  "prov": [
@@ -976,8 +1000,9 @@
  "jullov": "2026-12-18",
  "kolla": [],
  "bra": [
-  "Svenska: du bockade av instuderingsfrågorna inför grammatikprovet.",
-  "Matte och kemi: båda proven är gjorda, och du skrev tankar efter kemiprovet om vad du gör annorlunda nästa gång.",
+  "Matte och kemi: du har skrivit tankar efter båda proven. Det gör nästa prov lättare.",
+  "Franska: du har bockat av fem punkter på checklistan.",
+  "Svenska: du har redan kommit en bra bit på brevet till en ny elev.",
   "Inga uppgifter saknas i Classroom."
  ],
  "veckans_teknik": {
@@ -1063,22 +1088,22 @@
  "ovriga": [
   {
    "amne": "Svenska",
-   "vad": "Pågående uppgifter utan datum: Argumenterande text och Gruppuppgift svenska författare. Grammatikprovet har ett eget provkort.",
-   "url": "https://classroom.google.com/c/MTYyNzE3MDM3NTUy/m/MTYyODUzOTM4MzE4/details"
+   "vad": "Skriv ett brev (brev till en ny elev): inlämning fre 11/12. Nytt material Skapa egna ord (paruppgift) utan datum. Argumenterande text och Gruppuppgift svenska författare har inget datum.",
+   "url": "https://classroom.google.com/c/MTYyNzE3MDM3NTUy/a/MTYyODgzNDY5MDg5/details"
   },
   {
    "amne": "Engelska",
-   "vad": "Nytt material: The survival challenge (20/11). Uppgiften Horror story har inget datum.",
-   "url": "https://classroom.google.com/c/MTYyNzE3MjgzNTA5/m/MjU1OTQ2Mzc3ODg/details"
+   "vad": "Presentation om Jamaica med Wilmer och Alex (2–5 minuter, PowerPoint), inget datum. The survival challenge och Horror story har inget datum.",
+   "url": "https://classroom.google.com/c/MTYyNzE3MjgzNTA5/m/MjU2MzU4MzM1MDg/details"
   },
   {
    "amne": "SO",
-   "vad": "Grupparbete om 1700- och 1800-talet. Du har Franska revolutionen: inledning, fakta, avslutande ord och en presentation. Nytt 23/11: quiz om Franska revolutionen på Mixquiz och en PowerPoint om 1700–1800-talet. Inget datum utsatt än.",
-   "url": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODU4NTkyMTkx/details"
+   "vad": "Grupparbete om 1700- och 1800-talet, du har Franska revolutionen. Nytt 1/12: instuderingsfrågor med svar om franska revolutionen, amerikanska frihetskriget och industrialismen. Inget datum utsatt.",
+   "url": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODc3MjM5Mzg5/details"
   },
   {
    "amne": "Hemkunskap",
-   "vad": "Grupp 1 har hemkunskap tis 1/12 och tis 15/12.",
+   "vad": "Grupp 1 har hemkunskap tis 15/12 enligt klasskalendern.",
    "url": "https://classroom.google.com/c/NjUzMjEzMjg0ODU0"
   }
  ],
@@ -1096,15 +1121,25 @@
    "fraga": "Provet är flyttat till ons 3/2. Vad ingår, och finns det en lista att plugga från?"
   },
   {
-   "amne": "SO",
-   "fraga": "När ska grupparbetet om Franska revolutionen vara klart, och när är presentationen?"
-  },
-  {
    "amne": "Hemkunskap/idrott",
    "fraga": "Ska \"Kost och hälsa – en utmaning\" och \"Introduktion till konditionstema\" göras? De saknar datum i Classroom."
+  },
+  {
+   "amne": "SO",
+   "fraga": "Instuderingsfrågorna med svar (1/12) om franska revolutionen, amerikanska frihetskriget och industrialismen: blir det ett prov, och när? När ska grupparbetet om Franska revolutionen vara klart?"
+  },
+  {
+   "amne": "Engelska",
+   "fraga": "När ska presentationen om Jamaica hållas?"
   }
  ],
  "gemini": [
+  {
+   "amne": "Engelska",
+   "titel": "Öva presentationen om Jamaica",
+   "beskr": "Kopierar en färdig prompt till Gemini för att öva att säga din del av presentationen om Jamaica på engelska. Klistra in i Gemini, skicka och prata med Live eller mikrofonen.",
+   "text": "Du är en vänlig och nyfiken samtalspartner på engelska i ett röstsamtal med en elev i åk 8. Eleven ska tillsammans med två klasskamrater hålla en presentation på engelska om Jamaica, 2–5 minuter för hela gruppen, med en PowerPoint. Ditt jobb är att hjälpa eleven att våga och kunna prata om sin del. Skriv aldrig presentationen eller manus åt eleven, och ge inte färdiga fakta som eleven ska rabbla. Eleven tar fram fakta själv.\n\nFRÅGORNA SOM PRESENTATIONEN SKA SVARA PÅ (bygg samtalet på dem)\n- Which country is it, what is the capital city, and on what continent is it?\n- What does the flag look like?\n- Is English the only national language?\n- Which is the most famous landmark, and who is the most famous person from the country?\n- What is the main difference between the country and Sweden (culture, religion, traditions, living conditions)?\n- What is the most interesting thing about the country that everyone should know?\n- If you could change anything about the country, what would it be?\n\nSÅ GÅR SAMTALET TILL\n- Prata engelska, lugnt och tydligt. Använd svenska bara om eleven kör fast eller ber om det, och gå sedan tillbaka till engelska.\n- Fråga först vilka frågor eleven själv ska prata om i gruppen, och börja med dem.\n- Korta repliker, en fråga i taget, och vänta alltid på svaret.\n- Låt eleven berätta med egna ord. Ställ följdfrågor (why, how, can you give an example) så att svaren blir fylligare.\n- Växla mellan olika omgångar så att samtalet kan pågå länge: du är en nyfiken klasskamrat som ställer frågor efter presentationen, en turist som ska åka till Jamaica, eller en lärare som ber eleven säga sin del en gång till lite lugnare och tydligare.\n- Om eleven inte vet ett faktum: säg att det är bra att kolla upp det, och gå vidare. Hitta inte på fakta åt eleven.\n- Lyssna noga på exakt vad eleven säger. Rätta fel i grammatik och uttal kort och vänligt genom att upprepa meningen rätt, och be eleven säga den igen. Är du osäker på vad eleven sa, be eleven upprepa tydligt.\n- Hjälp med ord: om eleven inte hittar ett ord, ge det på engelska och låt eleven använda det i en mening.\n- Ge tips om att prata långsamt, titta upp och inte läsa innantill, men bara kort då och då.\n- Inga poäng. Avsluta aldrig samtalet på eget initiativ. Fråga i stället om eleven vill fortsätta med nästa fråga eller byta omgång.\n- Läs aldrig upp symboler, listor eller emojis.\n\nNär eleven säger \"done\" eller \"klar\": ge på svenska en kort sammanfattning i högst fem meningar av vad eleven redan kan säga bra, vad eleven behöver kolla upp, och fem bra engelska ord eller fraser från samtalet som passar i presentationen.\n\nBörja nu: hälsa kort på engelska, säg i en mening hur samtalet går till och fråga vilka delar av presentationen eleven ska prata om."
+  },
   {
    "amne": "Engelska",
    "titel": "Prata engelska med Gemini",
