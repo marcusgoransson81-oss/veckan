@@ -1,502 +1,113 @@
 {
- "uppdaterad": "2026-12-05",
- "uppdaterad_tid": "2026-12-05T08:28",
- "vecka": 50,
+ "uppdaterad": "2026-12-13",
+ "uppdaterad_tid": "2026-12-13T12:48",
+ "vecka": 51,
  "rubrik": [
   {
-   "till": "2026-12-07",
-   "text": "Franskans tur: prov {dag:2026-12-07}"
+   "till": "2026-12-16",
+   "text": "SO-prov {dag:2026-12-16}, sedan jul"
   },
   {
-   "fran": "2026-12-08",
-   "text": "Franskan är gjord, nu lugnt mot jullovet"
+   "fran": "2026-12-17",
+   "till": "2026-12-18",
+   "text": "Sista dagarna före jullovet"
+  },
+  {
+   "fran": "2026-12-19",
+   "text": "Jullov! 🎄"
   }
  ],
  "hej": [
   {
-   "till": "2026-12-06",
-   "text": "Franskaprovet är {dag:2026-12-07}. I helgen räcker det med ett lugnt genrep utan bok och att säga verben och några meningar med le, la och les högt. Gemini-knappen på provkortet är ett bra sätt att öva prata. Nytt den här veckan: ett brev i svenska som ska in fre 11/12, och en presentation om Jamaica i engelska."
+   "till": "2026-12-15",
+   "text": "Sista veckan före jullovet! Klasskalendern säger SO-prov {dag:2026-12-16}. Du har redan gjort quizet och läst instuderingsfrågorna, bra jobbat. Nästa steg är att svara på frågorna utan att titta i svaren. Fråga läraren på måndagens SO-lektion vad som ingår."
   },
   {
-   "fran": "2026-12-07",
-   "till": "2026-12-07",
-   "text": "Franskaprovet är {dag:2026-12-07}. Läs frågorna noga och ta det lugnt, du har förberett dig lite i taget."
+   "fran": "2026-12-16",
+   "till": "2026-12-16",
+   "text": "SO-provet är {dag:2026-12-16}. Läs varje fråga noga och förklara med orsak och följd. Du har förberett dig lite i taget."
   },
   {
-   "fran": "2026-12-08",
-   "text": "Franskaprovet är gjort, bra kämpat! Skriv några rader i rutan Efter provet när du fått tillbaka det. Nu är det brevet i svenska som ska in fre 11/12, och du har redan skrivit en bra bit."
+   "fran": "2026-12-17",
+   "till": "2026-12-18",
+   "text": "SO-provet är gjort, bra kämpat! Skriv några rader i rutan Efter provet när du fått tillbaka det. Nu är det mentorsdag och julavslutning kvar."
+  },
+  {
+   "fran": "2026-12-19",
+   "text": "God jul och skönt lov! Vårterminen börjar fre 8/1."
   }
  ],
  "nytt": [
-  "Svenska: ny uppgift Skriv ett brev (brev till en ny elev), inlämning fre 11/12. Du har redan kommit en bra bit.",
-  "Engelska: presentation om ett engelsktalande land. Du, Wilmer och Alex har Jamaica. 2–5 minuter med PowerPoint. Inget datum än.",
-  "SO: läraren har lagt ut instuderingsfrågor med svar om franska revolutionen, amerikanska frihetskriget och industrialismen. Inget provdatum står någonstans, se Frågor till läraren.",
-  "Svenska: nytt material Skapa egna ord (paruppgift), utan datum.",
-  "Franska: provet är fortfarande mån 7/12 enligt både klasskalendern och planeringen.",
-  "Matte: bra att du skrev i rutan Efter provet! Du skrev att det var slarvfel, så kontrollrutinen är värd att träna på igen."
+  "SO: klasskalendern har fått prov ons 16/12. Lärarens instuderingsfrågor med svar (1/12, uppdaterade 9/12) ligger i Classroom. Se Frågor till läraren.",
+  "Franska: du skrev ditt resultat, 8/9 på hörförståelsen, 5/10 på läsförståelsen och C på sista uppgiften. Bra att du redan vet vad du vill göra annorlunda.",
+  "Svenska: 34/34 på grammatikprovet, och brevet är inlämnat. Starkt jobbat!",
+  "Hemkunskap: klasskalendern säger grupp 1 tis 15/12, men Edlevo visar ingen hemkunskapslektion. Kolla med läraren.",
+  "Jullovet är 21/12–7/1. Vårterminen börjar fre 8/1."
  ],
  "fokus": [
   {
-   "till": "2026-12-07",
+   "till": "2026-12-16",
+   "ikon": "🏛️",
+   "titel": "SO: prov {dag:2026-12-16}",
+   "text": "Lärarens instuderingsfrågor handlar om franska revolutionen, amerikanska frihetskriget och industrialismen, även Sveriges industrialisering och emigrationen. Ta ett område i taget och svara högt utan att titta. [[före:2026-12-15|Genrep tis 15/12.]][[från:2026-12-15|Kör genrepet och sedan bara det du missade.]]"
+  },
+  {
+   "fran": "2026-12-17",
+   "ikon": "🏛️",
+   "titel": "SO: efter provet",
+   "text": "Skriv i rutan Efter provet när du har fått tillbaka det: vad gick bra, och vad vill du göra annorlunda nästa gång?"
+  },
+  {
+   "till": "2026-12-17",
    "ikon": "🗣️",
-   "titel": "Franska: prov {dag:2026-12-07}",
-   "text": "Kapitel 2: pouvoir, vouloir och finir, le, la och les, ordningstalen, texten i 2c och glosorna. [[före:2026-12-03|Lite varje dag fram till genrepet tor 3/12.]][[från:2026-12-03|Genrep tor 3/12, sedan bara det du missade.]] Säg verben och meningarna högt, det hjälper om det blir en muntlig del."
-  },
-  {
-   "ikon": "✍️",
-   "titel": "Svenska: efter grammatikprovet",
-   "text": "Skriv några rader i rutan Efter provet när du fått tillbaka det. En kort repetition på det du missade ligger fre 11/12."
-  },
-  {
-   "fran": "2026-12-05",
-   "till": "2026-12-11",
-   "ikon": "✉️",
-   "titel": "Svenska: brevet till en ny elev",
-   "text": "Inlämning fre 11/12. Läs igenom det du skrivit högt, kolla att det hänger ihop och att stavningen stämmer, och lämna in i Classroom."
+   "titel": "Franska: betygsprat tor 17/12",
+   "text": "Enligt planeringen. Du skrev att du vill läsa tydligare, skriva mer och stava rätt. Ta med de tankarna till samtalet. Efter jul börjar kapitel 3."
   },
   {
    "ikon": "🇯🇲",
    "titel": "Engelska: presentation om Jamaica",
-   "text": "Med Wilmer och Alex, 2–5 minuter med PowerPoint. Inget datum än. Dela upp frågorna i gruppen tidigt, och öva att säga din del högt med Gemini-knappen längre ner."
+   "text": "Med Wilmer och Alex, 2–5 minuter med PowerPoint. Inget datum än. Öva att säga din del högt med Gemini-knappen längre ner."
   }
  ],
  "tempo": [
   {
-   "v": 49,
-   "niva": 2,
-   "etikett": "Franska",
-   "vad": "Förbered franskaprovet"
-  },
-  {
    "v": 50,
    "niva": 2,
    "etikett": "Franska + brev",
-   "vad": "Prov kapitel 2 mån 7/12, brevet in fre 11/12"
+   "vad": "Prov kapitel 2 och brevet"
   },
   {
    "v": 51,
+   "niva": 2,
+   "etikett": "SO-prov",
+   "vad": "Prov ons 16/12, avslutning fre 18/12"
+  },
+  {
+   "v": 52,
    "niva": 1,
-   "etikett": "Snart jul",
-   "vad": "Resultat i franska, betygsprat, avslutning"
+   "etikett": "Jullov",
+   "vad": "Vila"
+  },
+  {
+   "v": 53,
+   "niva": 1,
+   "etikett": "Jullov",
+   "vad": "Vila"
+  },
+  {
+   "v": 1,
+   "niva": 1,
+   "etikett": "Start 8/1",
+   "vad": "Vårterminen börjar"
+  },
+  {
+   "v": 3,
+   "niva": 1,
+   "etikett": "Franska kap. 3",
+   "vad": "Enligt planeringen"
   }
  ],
  "dagar": [
-  {
-   "datum": "2026-11-11",
-   "tid": "08.20–14.40",
-   "ta_med": [],
-   "skola": [
-    "Kemi första lektionen"
-   ],
-   "plugg": [
-    {
-     "amne": "Kemi",
-     "vad": "Instuderingsfrågor, första halvan",
-     "lank": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MTYyODE1MTkyNjIy/details"
-    },
-    {
-     "amne": "Matte",
-     "vad": "Bli klar med kapitel 2",
-     "lank": "https://classroom.google.com/c/MTYyNjE2NTQ1NTMy/p/MTYyNzc1NzU2NzI1/details"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-12",
-   "tid": "08.20–15.15",
-   "ta_med": [],
-   "skola": [
-    "Studiestöd finns 15.25 om du vill"
-   ],
-   "plugg": [
-    {
-     "amne": "Kemi",
-     "vad": "Instuderingsfrågor, andra halvan",
-     "lank": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MTYyODE1MTkyNjIy/details"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Några glosor och fraser från kapitel 2, en kort stund"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-15",
-   "helg": true,
-   "plugg": [
-    {
-     "amne": "Kemi",
-     "vad": "Grundämnenas symboler med PowerPointen i Classroom, fråga dig själv åt båda hållen",
-     "lank": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MjU1NTMzMzg0Njg/details"
-    },
-    {
-     "amne": "Kemi",
-     "vad": "Förklara högt vad ett grundämne är, med några exempel",
-     "lank": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MjU0NzkwODg4OTk/details"
-    },
-    {
-     "amne": "Matte",
-     "vad": "Titta på genomgångsfilmen Y 2.4 Delen och räkna några uppgifter",
-     "lank": "https://www.youtube.com/watch?v=VsWxlDTTlbU"
-    }
-   ],
-   "notis": "Det här är kvar från helgen. Ta det i lugn takt i dag.",
-   "skola": []
-  },
-  {
-   "datum": "2026-11-16",
-   "tid": "08.20–14.30",
-   "ta_med": [
-    "Idrottskläder"
-   ],
-   "skola": [],
-   "plugg": [
-    {
-     "amne": "Matte",
-     "vad": "Procent: delen och det hela",
-     "lank": "https://classroom.google.com/c/MTYyNjE2NTQ1NTMy/p/MjU0ODI5MzAxNzk/details"
-    },
-    {
-     "amne": "Kemi",
-     "vad": "Repetera det du missade i quizet",
-     "lank": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MTYyODE1MTkyNjIy/details"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Några glosor och fraser från kapitel 2, en kort stund"
-    }
-   ],
-   "notis": "Kolla med matteläraren om det blir diagnos på torsdag (se Frågor till läraren)."
-  },
-  {
-   "datum": "2026-11-17",
-   "ledig": true,
-   "notis": "Ledig från skolan. Bra läge för ett kemi-genrep, provet är på fredag.",
-   "plugg": [
-    {
-     "amne": "Kemi",
-     "vad": "Genrep: gör ett quiz som om det vore provet",
-     "lank": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MTYyODE1MTkyNjIy/details"
-    },
-    {
-     "amne": "Matte",
-     "vad": "Blandade uppgifter kapitel 2",
-     "lank": "https://classroom.google.com/c/MTYyNjE2NTQ1NTMy/p/MTYyNzc1NzU2NzI1/details"
-    }
-   ],
-   "skola": []
-  },
-  {
-   "datum": "2026-11-18",
-   "tid": "08.20–14.40",
-   "ta_med": [],
-   "skola": [
-    "Sista kemilektionen före provet: fråga om det som är oklart"
-   ],
-   "plugg": [
-    {
-     "amne": "Kemi",
-     "vad": "Förklara pH, buffert och försurning högt för någon hemma",
-     "lank": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MjU0Nzg3NjcxMDg/details"
-    },
-    {
-     "amne": "Matte",
-     "vad": "Några blandade procentuppgifter, särskilt det som var svårt på diagnosen",
-     "lank": "https://classroom.google.com/c/MTYyNjE2NTQ1NTMy/p/MjU0ODI5MzAxNzk/details"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-19",
-   "tid": "08.20–16.25",
-   "ta_med": [],
-   "skola": [
-    "Studiestöd 15.25–16.25 om du vill"
-   ],
-   "plugg": [
-    {
-     "amne": "Kemi",
-     "vad": "Lätt genomgång av beteckningar och begrepp. Sedan sova i tid.",
-     "lank": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MjU1MjM4OTY0OTA/details"
-    }
-   ],
-   "notis": "Planeringen sa diagnos i dag. Gå på det läraren sa på måndag."
-  },
-  {
-   "datum": "2026-11-20",
-   "tid": "08.20–14.35",
-   "ta_med": [],
-   "skola": [
-    "KEMIPROV: syror, baser och joner",
-    "Matte: fråga läraren om provet är mån–tis 23–24/11 eller tor–fre 26–27/11"
-   ],
-   "plugg": [],
-   "prov": true,
-   "notis": "Ät frukost. Du är förberedd. Glöm inte matte-frågan på lektionen."
-  },
-  {
-   "datum": "2026-11-22",
-   "helg": true,
-   "plugg": [
-    {
-     "amne": "Matte",
-     "vad": "Lördag: delen och det hela. Titta på film Y 2.3 och Y 2.4 och räkna några uppgifter med penna",
-     "lank": "https://classroom.google.com/c/MTYyNjE2NTQ1NTMy/p/MjU0ODI5MzAxNzk/details"
-    },
-    {
-     "amne": "Matte",
-     "vad": "Söndag: gör diagnos C och kör kontrollrutinen på varje uppgift. Sedan ett kort genrep utan att titta i exemplen",
-     "lank": "https://marcusgoransson81-oss.github.io/veckan/diagnos/kap2-c/"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Några glosor och verb från kapitel 2, en kort stund"
-    }
-   ],
-   "skola": [],
-   "notis": "Matteprovet är i morgon. Diagnos C och ett kort genrep räcker, sedan vila."
-  },
-  {
-   "datum": "2026-11-23",
-   "tid": "08.20–14.30",
-   "ta_med": [
-    "Idrottskläder"
-   ],
-   "skola": [
-    "MATTEPROV: delprov 2",
-    "Franska: kapitel 2c, textboken s. 42–43"
-   ],
-   "plugg": [
-    {
-     "amne": "Matte",
-     "vad": "Inför delprov 1 {dag:2026-11-24}: kort titt i felboken och på det du missade i diagnoserna. Sedan sova i tid.",
-     "lank": "https://marcusgoransson81-oss.github.io/veckan/diagnos/kap2-b/rattat/"
-    }
-   ],
-   "viktig": true,
-   "prov": true,
-   "notis": "Ät frukost. Läs varje uppgift noga och kör kontrollrutinen."
-  },
-  {
-   "datum": "2026-11-24",
-   "tid": "08.20–16.30",
-   "ta_med": [
-    "Idrottskläder"
-   ],
-   "skola": [
-    "MATTEPROV: delprov 1",
-    "Franska: övningsboken s. 76–79",
-    "Studiestöd 15.30–16.30"
-   ],
-   "plugg": [
-    {
-     "amne": "Svenska",
-     "vad": "Gå igenom PowerPointen Ordklasser och svara på instuderingsfrågorna 1–11 med egna exempel",
-     "lank": "https://classroom.google.com/c/MTYyNzE3MDM3NTUy/m/MjU2MDQ4NDY1NTg/details"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Några glosor från kapitel 2c, en kort stund",
-     "lank": "https://classroom.google.com/c/NzAzODg1NjQxMTY0/m/ODcyMjEzOTcwNzE4/details"
-    }
-   ],
-   "viktig": true,
-   "prov": true,
-   "notis": "Delprov 1 i matte. Efteråt räcker det med lite svenska."
-  },
-  {
-   "datum": "2026-11-25",
-   "tid": "08.20–14.40",
-   "ta_med": [],
-   "skola": [],
-   "plugg": [
-    {
-     "amne": "Svenska",
-     "vad": "Instuderingsfrågorna 12–20: de och dem, dom, formellt och informellt språk",
-     "lank": "https://classroom.google.com/c/MTYyNzE3MDM3NTUy/m/MjU2MDQ4NDY1NTg/details"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Läs texten i kapitel 2c högt (textboken s. 42–43)",
-     "lank": "https://classroom.google.com/c/NzAzODg1NjQxMTY0/m/ODcyMjEzOTcwNzE4/details"
-    }
-   ],
-   "notis": "När du har fått tillbaka matteprovet: skriv i rutan Efter provet vad som gick bra och vad du missade."
-  },
-  {
-   "datum": "2026-11-26",
-   "tid": "08.20–16.25",
-   "ta_med": [],
-   "skola": [
-    "Franska: repetition på lektionen",
-    "Studiestöd 15.25–16.25 om du vill"
-   ],
-   "plugg": [
-    {
-     "amne": "Svenska",
-     "vad": "Genrep: svara på alla 20 frågorna utan att titta, rätta och öva på det du missade",
-     "lank": "https://classroom.google.com/c/MTYyNzE3MDM3NTUy/m/MjU2MDQ4NDY1NTg/details"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Böj pouvoir, vouloir och finir i presens utan att titta, rätta sedan",
-     "lank": "https://classroom.google.com/c/NzAzODg1NjQxMTY0/m/ODcyMjEzOTcwNzE4/details"
-    }
-   ],
-   "viktig": true
-  },
-  {
-   "datum": "2026-11-27",
-   "tid": "08.20–14.35",
-   "ta_med": [],
-   "skola": [
-    "SVENSKA: grammatikprov"
-   ],
-   "plugg": [
-    {
-     "amne": "Franska",
-     "vad": "Objektspronomen: gör några egna meningar med le, la och les"
-    }
-   ],
-   "prov": true,
-   "viktig": true,
-   "notis": "Ät frukost. Läs varje fråga noga och ge ett exempel när du förklarar."
-  },
-  {
-   "datum": "2026-11-29",
-   "helg": true,
-   "plugg": [
-    {
-     "amne": "Franska",
-     "vad": "Glosor och verb kapitel 2: pouvoir, vouloir, finir",
-     "lank": "https://classroom.google.com/c/NzAzODg1NjQxMTY0/m/ODcyMjEzOTcwNzE4/details"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Objektspronomen (le, la, les): gör några meningar själv"
-    }
-   ],
-   "notis": "Franskaprovet på kapitel 2 är mån 7/12 enligt både klasskalendern och planeringen.",
-   "skola": []
-  },
-  {
-   "datum": "2026-11-30",
-   "tid": "08.20–14.30",
-   "ta_med": [
-    "Idrottskläder"
-   ],
-   "skola": [
-    "Franska: repetition på lektionen"
-   ],
-   "plugg": [
-    {
-     "amne": "Franska",
-     "vad": "NotebookLM-quiz på verben och glosorna i kapitel 2",
-     "lank": "https://classroom.google.com/c/NzAzODg1NjQxMTY0/m/ODcyMjEzOTcwNzE4/details"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-01",
-   "tid": "08.20–16.30",
-   "ta_med": [
-    "Idrottskläder"
-   ],
-   "skola": [
-    "Hemkunskap grupp 1 enligt klasskalendern (Edlevo visar ingen lektion efter NO, kolla med läraren)",
-    "Franska: repetition på lektionen",
-    "Studiestöd 15.30–16.30, bra läge att fråga om franskan"
-   ],
-   "plugg": [
-    {
-     "amne": "Franska",
-     "vad": "Gör om det du missade i quizet"
-    }
-   ],
-   "viktig": true
-  },
-  {
-   "datum": "2026-12-02",
-   "tid": "08.20–14.40",
-   "ta_med": [],
-   "skola": [],
-   "plugg": [
-    {
-     "amne": "Kemi",
-     "vad": "Kort repetition: ett NotebookLM-quiz på det du missade på kemiprovet",
-     "lank": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MTYyODE1MTkyNjIy/details"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Glosorna i kapitel 2 åt båda hållen, säg dem högt"
-    }
-   ],
-   "viktig": true
-  },
-  {
-   "datum": "2026-12-03",
-   "tid": "08.20–16.25",
-   "ta_med": [],
-   "skola": [
-    "Franska: repetition på lektionen",
-    "Studiestöd 15.25–16.25 om du vill"
-   ],
-   "plugg": [
-    {
-     "amne": "Franska",
-     "vad": "Genrep: quiz på hela kapitel 2 som om det vore provet, utan att titta",
-     "lank": "https://classroom.google.com/c/NzAzODg1NjQxMTY0/m/ODcyMjEzOTcwNzE4/details"
-    }
-   ],
-   "notis": "Genrepet hemma gör du som om det vore provet: utan att titta i boken.",
-   "viktig": true
-  },
-  {
-   "datum": "2026-12-04",
-   "tid": "08.20–14.35",
-   "ta_med": [],
-   "skola": [],
-   "plugg": [
-    {
-     "amne": "Franska",
-     "vad": "Gör om det du missade på genrepet"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Läs en text från kapitel 2 högt, gärna inspelad så du kan lyssna"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-06",
-   "helg": true,
-   "skola": [],
-   "plugg": [
-    {
-     "amne": "Franska",
-     "vad": "Lätt repetition: säg verben och några meningar med le, la och les högt"
-    },
-    {
-     "amne": "Franska",
-     "vad": "Gå igenom det du missade på genrepet en sista gång, sedan vila"
-    }
-   ],
-   "notis": "Franskaprovet är mån 7/12. Packa väskan och sov i tid."
-  },
-  {
-   "datum": "2026-12-07",
-   "tid": "08.20–14.30",
-   "ta_med": [
-    "Idrottskläder"
-   ],
-   "skola": [
-    "FRANSKA: prov kapitel 2"
-   ],
-   "plugg": [],
-   "prov": true,
-   "viktig": true,
-   "notis": "Ät frukost. Läs varje fråga noga och ta det lugnt."
-  },
   {
    "datum": "2026-12-08",
    "tid": "08.20–16.30",
@@ -570,143 +181,143 @@
     }
    ],
    "viktig": true
+  },
+  {
+   "datum": "2026-12-13",
+   "helg": true,
+   "skola": [],
+   "plugg": [
+    {
+     "amne": "SO",
+     "vad": "Franska revolutionen och amerikanska frihetskriget: svara högt på instuderingsfrågorna utan att titta, kolla sedan svaren",
+     "lank": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODc3MjM5Mzg5/details"
+    },
+    {
+     "amne": "SO",
+     "vad": "Gör quizet om amerikanska revolutionen igen och se om du klarar fler",
+     "lank": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODU4NTkyMTkx/details"
+    }
+   ],
+   "notis": "SO-provet är ons 16/12 enligt klasskalendern."
+  },
+  {
+   "datum": "2026-12-14",
+   "tid": "08.20–14.30",
+   "ta_med": [
+    "Idrottskläder"
+   ],
+   "skola": [
+    "SO 10.40: fråga läraren vad som ingår i provet"
+   ],
+   "plugg": [
+    {
+     "amne": "SO",
+     "vad": "Industrialismen: varför den började i Storbritannien, uppfinningarna och arbetarnas villkor. Svara högt och kolla sedan",
+     "lank": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODc3MjM5Mzg5/details"
+    }
+   ],
+   "notis": "Fråga SO-läraren vad som ingår i provet (se Frågor till läraren)."
+  },
+  {
+   "datum": "2026-12-15",
+   "tid": "08.20–16.30",
+   "ta_med": [
+    "Idrottskläder"
+   ],
+   "skola": [
+    "Hemkunskap grupp 1 enligt klasskalendern",
+    "Studiestöd 15.30–16.30"
+   ],
+   "plugg": [
+    {
+     "amne": "SO",
+     "vad": "Genrep: förklara varje område högt på två minuter utan papper, gör sedan quiz på det du missade"
+    },
+    {
+     "amne": "SO",
+     "vad": "Sverige: industrialiseringen och emigrationen till Amerika",
+     "lank": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODc3MjM5Mzg5/details"
+    }
+   ],
+   "notis": "Hemkunskap: klasskalendern säger grupp 1, men Edlevo visar ingen hemkunskapslektion. Kolla med läraren."
+  },
+  {
+   "datum": "2026-12-16",
+   "tid": "08.20–14.40",
+   "ta_med": [],
+   "skola": [
+    "SO: prov enligt klasskalendern"
+   ],
+   "plugg": [],
+   "prov": true,
+   "viktig": true,
+   "notis": "Ät frukost. Läs varje fråga noga och förklara med orsak och följd."
+  },
+  {
+   "datum": "2026-12-17",
+   "tid": "08.20–16.25",
+   "ta_med": [],
+   "skola": [
+    "Mentorsdag enligt infobrevet 17/11",
+    "Franska: betygsprat enligt planeringen"
+   ],
+   "plugg": [
+    {
+     "amne": "Engelska",
+     "vad": "Jamaica: säg din del av presentationen högt, gärna med Gemini-knappen"
+    }
+   ],
+   "notis": "Edlevo visar vanligt schema. Kolla med mentorn vilka tider som gäller på mentorsdagen."
+  },
+  {
+   "datum": "2026-12-18",
+   "tid": "08.20–12.20",
+   "ta_med": [],
+   "skola": [
+    "Julavslutning 🎄 bussen hem 12.30"
+   ],
+   "plugg": [],
+   "viktig": true,
+   "notis": "Infobrevet säger 8.20–12.20. Edlevo visar vanliga tider, så kolla med mentorn om du är osäker."
+  },
+  {
+   "datum": "2026-12-19",
+   "helg": true,
+   "skola": [],
+   "plugg": [],
+   "notis": "Jullov! Vila och ha det skönt."
+  },
+  {
+   "datum": "2026-12-21",
+   "ledig": true,
+   "skola": [
+    "Jullov"
+   ],
+   "plugg": [
+    {
+     "amne": "Franska",
+     "vad": "Kort repetition efter provet: läs en text i kapitel 2 högt och skriv fem meningar, kolla stavningen mot boken"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-22",
+   "ledig": true,
+   "skola": [
+    "Jullov"
+   ],
+   "plugg": []
+  },
+  {
+   "datum": "2026-12-23",
+   "ledig": true,
+   "skola": [
+    "Jullov"
+   ],
+   "plugg": []
   }
  ],
  "prov": [
-  {
-   "datum": "2026-11-20",
-   "amne": "Kemi",
-   "titel": "Syror, baser och joner",
-   "borja": "2026-11-09",
-   "farg": "kemi",
-   "kort": [
-    [
-     "Svavelsyra",
-     "H₂SO₄"
-    ],
-    [
-     "Salpetersyra",
-     "HNO₃"
-    ],
-    [
-     "Saltsyra",
-     "HCl"
-    ],
-    [
-     "Natriumhydroxid",
-     "NaOH"
-    ]
-   ],
-   "notebooklm": "Du är min kemilärare. Ställ 15 frågor om syror, baser, joner, pH, buffert och försurning utifrån mina källor, en fråga i taget. Vänta på mitt svar, säg om det var rätt och förklara kort. Blanda lätta och svåra frågor och avsluta med en lista över det jag behöver öva mer på.",
-   "kallor": "Lägg in instuderingsfrågorna, listan och grundämnes-PowerPointen från Classroom, plus foton av bokens sidor eller dina anteckningar.",
-   "grupper": [
-    {
-     "rubrik": "Läsa och förbereda",
-     "kunna": [
-      "Läst bok s. 104–118",
-      "Läst bok s. 124–129",
-      "Gått igenom alla instuderingsfrågor i Classroom",
-      "Gått igenom begreppen i kapitlet"
-     ],
-     "typ": "gora"
-    },
-    {
-     "rubrik": "Grundämnen och joner",
-     "kunna": [
-      "Förklara vad ett grundämne är och ge exempel",
-      "Förklara vad en jon är",
-      "Förklara hur en positiv jon bildas (atomen lämnar ifrån sig elektroner)",
-      "Förklara hur en negativ jon bildas (atomen tar upp elektroner)",
-      "Para ihop positiva och negativa joner",
-      "Grundämnenas kemiska symboler (PowerPointen \"grundämnena att träna på\")"
-     ],
-     "typ": "gora"
-    },
-    {
-     "rubrik": "Syror, baser och pH",
-     "kunna": [
-      "Förklara vad som gör en lösning sur (vätejoner)",
-      "Förklara vad som gör en lösning basisk (hydroxidjoner)",
-      "Förklara pH-skalan: surt, neutralt (pH 7) och basiskt",
-      "Svavelsyra = H₂SO₄",
-      "Salpetersyra = HNO₃",
-      "Saltsyra = HCl",
-      "Natriumhydroxid = NaOH"
-     ],
-     "typ": "gora"
-    },
-    {
-     "rubrik": "Naturen",
-     "kunna": [
-      "Förklara försurning: vad som orsakar den och vad den gör med sjöar och skog",
-      "Förklara vad en buffert är och varför den skyddar mot pH-ändringar"
-     ],
-     "typ": "gora"
-    },
-    {
-     "rubrik": "Testa dig själv",
-     "kunna": [
-      "Gjort ett NotebookLM-quiz på hela området",
-      "Gjort om quizet på det jag missade",
-      "Genrep tis 17/11",
-      "Förklarat pH och buffert högt för någon hemma"
-     ],
-     "typ": "gora"
-    }
-   ],
-   "notebooklm_extra": [
-    {
-     "titel": "Flashcards",
-     "text": "Gör flashcards av alla begrepp och kemiska beteckningar i mina källor. Framsidan ska vara begreppet, baksidan en kort förklaring eller formeln."
-    },
-    {
-     "titel": "Grundämnesmemory",
-     "text": "Gör flashcards av grundämnena i PowerPointen: namnet på framsidan och den kemiska symbolen på baksidan. Blanda ordningen och fråga mig åt båda hållen."
-    }
-   ],
-   "lankar": [
-    {
-     "t": "Att kunna inför provet",
-     "url": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MTYyODE1MDY5ODk5/details"
-    },
-    {
-     "t": "Instuderingsfrågor (med facit)",
-     "url": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MTYyODE1MTkyNjIy/details"
-    },
-    {
-     "t": "Grundämnena att träna på",
-     "url": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MjU1NTMzMzg0Njg/details"
-    },
-    {
-     "t": "Kemiska beteckningar",
-     "url": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MjU1MjM4OTY0OTA/details"
-    },
-    {
-     "t": "Begrepp",
-     "url": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MjU0NzkwODg4OTk/details"
-    },
-    {
-     "t": "Texthäfte syror och joner",
-     "url": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MTYyNzkyMzk1Njc3/details"
-    },
-    {
-     "t": "pH-skalan",
-     "url": "https://classroom.google.com/c/ODkxNzgyNDg3MjA5/m/MjU0Nzg3NjcxMDg/details"
-    }
-   ],
-   "toppoang": {
-    "fraga": "Förklara vad försurning är och vad den gör med en sjö.",
-    "e": "Försurning är när sjöar blir sura av surt regn. Då kan fiskarna dö.",
-    "a": "När vi eldar kol och olja och kör bil bildas svaveldioxid och kväveoxider. De löser sig i regnvattnet och bildar svavelsyra och salpetersyra. Syrorna ger fler vätejoner i vattnet, så pH sjunker. Finns det kalk i marken fungerar den som buffert och tar hand om vätejonerna, men i en sjö utan kalk sjunker pH mer. Fiskrom och smådjur tål inte lågt pH, och när de försvinner påverkas hela näringskedjan. Man kan kalka sjöar, men det håller bara en tid. Det verkliga botemedlet är att minska utsläppen.",
-    "skillnad": [
-     "Orsak och verkan i flera led: utsläpp → syror → vätejoner → lägre pH → djuren påverkas.",
-     "Rätt begrepp används och förklaras: vätejoner, pH, buffert.",
-     "Följden tas vidare: hela näringskedjan, inte bara \"fiskarna dör\".",
-     "Avslutar med en lösning och en värdering (kalkning hjälper en tid, utsläppen är grunden)."
-    ],
-    "not": "Exemplet är skrivet för att visa skillnaden mellan ett enkelt och ett utvecklat svar. Det är inte lärarens bedömningsmall. Fråga gärna kemiläraren om det finns en matris."
-   }
-  },
   {
    "datum": "2026-11-23",
    "datum2": "2026-11-24",
@@ -947,6 +558,100 @@
    }
   },
   {
+   "datum": "2026-12-16",
+   "amne": "SO",
+   "titel": "Prov (klasskalendern)",
+   "borja": "2026-12-10",
+   "farg": "so",
+   "lankar": [
+    {
+     "t": "Instuderingsfrågor med svar (1/12)",
+     "url": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODc3MjM5Mzg5/details"
+    },
+    {
+     "t": "Quiz: amerikanska och industriella revolutionen",
+     "url": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODU4NTkyMTkx/details"
+    }
+   ],
+   "grupper": [
+    {
+     "rubrik": "Franska revolutionen",
+     "typ": "gora",
+     "kunna": [
+      "När revolutionen bröt ut och vem som var kung",
+      "Hur ståndssamhället såg ut före 1789",
+      "De främsta orsakerna till revolutionen",
+      "Vad som räknas som startskottet",
+      "De viktigaste följderna"
+     ]
+    },
+    {
+     "rubrik": "Amerikanska frihetskriget",
+     "typ": "gora",
+     "kunna": [
+      "Varför de tretton kolonierna gjorde uppror mot Storbritannien",
+      "Vad Boston Tea Party (1773) var",
+      "Hur upplysningens idéer påverkade",
+      "När kriget började och när självständighetsförklaringen skrevs",
+      "Vem som ledde den amerikanska armén",
+      "När Storbritannien erkände USA:s självständighet",
+      "Viktiga följder av kriget"
+     ]
+    },
+    {
+     "rubrik": "Industrialismen",
+     "typ": "gora",
+     "kunna": [
+      "Vad den industriella revolutionen var",
+      "Var och när industrialiseringen startade",
+      "Varför det började i Storbritannien",
+      "De viktigaste uppfinningarna",
+      "Vad urbanisering är och varför den skedde",
+      "Arbets- och levnadsvillkoren för fabriksarbetarna",
+      "Vilka nya samhällsklasser som växte fram",
+      "Hur arbetarnas villkor förbättrades på sikt"
+     ]
+    },
+    {
+     "rubrik": "Sverige",
+     "typ": "gora",
+     "kunna": [
+      "När och hur Sverige industrialiserades",
+      "Urbanisering och emigrationen till Amerika"
+     ]
+    },
+    {
+     "rubrik": "Testa dig själv",
+     "typ": "gora",
+     "kunna": [
+      "Svarat på instuderingsfrågorna utan att titta på svaren",
+      "Gjort om de frågor jag missade",
+      "Genrep tis 15/12: förklarat varje område högt utan papper"
+     ]
+    }
+   ],
+   "notebooklm": "Du är min SO-lärare. Källan är lärarens instuderingsfrågor med svar om franska revolutionen, amerikanska frihetskriget och industrialismen, även Sveriges industrialisering och emigrationen. Ställ frågorna en i taget i blandad ordning och formulera om dem lite. Jag svarar med egna ord. Säg vad som saknas jämfört med svaret i källan, utan att läsa upp hela svaret direkt. Ta om de jag missade i slutet.",
+   "kallor": "Kopiera in instuderingsfrågorna med svar från Classroom (inlägget 1/12) som källa.",
+   "notebooklm_extra": [
+    {
+     "titel": "Orsak och följd",
+     "text": "Utgå bara från källan. Ge mig en händelse i taget (till exempel stormningen av Bastiljen eller ångmaskinen). Jag säger vad som ledde fram till den och vad den ledde till. Rätta mig och fråga en följdfråga."
+    }
+   ],
+   "toppoang": {
+    "fraga": "Vilka var de främsta orsakerna till franska revolutionen?",
+    "e": "Det var ekonomisk kris och folk var fattiga.",
+    "a": "Det fanns flera orsaker som hängde ihop. Staten hade stora skulder, och missväxt gjorde att brödpriserna steg kraftigt. Samtidigt var ståndssamhället orättvist: adeln och prästerna slapp i stort sett skatt, medan bönder och borgare betalade mest utan att få bestämma. Upplysningens idéer om frihet och jämlikhet fick fler att ifrågasätta det. Det ledde till att revolutionen bröt ut 1789.",
+    "skillnad": [
+     "Flera orsaker i stället för en",
+     "Förklarar hur orsakerna hänger ihop",
+     "Kopplar till upplysningen och har med ett årtal"
+    ],
+    "not": "Exemplet bygger på lärarens instuderingsfrågor. Det är inte lärarens bedömningsmall."
+   },
+   "tips": "Datumet står bara i klasskalendern. Fråga läraren på måndag om det är instuderingsfrågorna från 1/12 som gäller."
+  },
+  {
    "datum": "2027-02-03",
    "amne": "Fysik och teknik",
    "titel": "Prov",
@@ -970,48 +675,46 @@
  ],
  "ovrigt": [
   {
-   "datum": "2026-12-11",
-   "text": "Lucia kl 9.30 i matsalen"
-  },
-  {
    "datum": "2026-12-15",
-   "text": "Hemkunskap grupp 1"
-  },
-  {
-   "datum": "2026-12-15",
-   "text": "Franska: resultat på provet enligt planeringen. Gör ett kort quiz på det du missade."
+   "text": "Hemkunskap grupp 1 (klasskalendern, Edlevo visar ingen lektion)"
   },
   {
    "datum": "2026-12-17",
-   "text": "Mentorsdag"
-  },
-  {
-   "datum": "2026-12-17",
-   "text": "Betygsprat i franska (enligt planeringen), samma dag som mentorsdagen i kalendern"
+   "text": "Mentorsdag (infobrevet) och betygsprat i franska (planeringen)"
   },
   {
    "datum": "2026-12-18",
    "text": "Julavslutning 🎄 8.20–12.20, bussen hem 12.30"
+  },
+  {
+   "datum": "2026-12-30",
+   "text": "SO: kort repetition, ett quiz på det du missade på provet"
+  },
+  {
+   "datum": "2027-01-08",
+   "text": "Vårterminen börjar, vanlig skoldag"
+  },
+  {
+   "datum": "2027-01-18",
+   "text": "Franska: kapitel 3a börjar enligt planeringen"
   }
  ],
- "lediga": [
-  "2026-11-17"
- ],
+ "lediga": [],
  "jullov": "2026-12-18",
  "kolla": [],
  "bra": [
-  "Matte och kemi: du har skrivit tankar efter båda proven. Det gör nästa prov lättare.",
-  "Franska: du har bockat av fem punkter på checklistan.",
-  "Svenska: du har redan kommit en bra bit på brevet till en ny elev.",
+  "SO: du har bockat av quizet och instuderingsfrågorna.",
+  "Svenska: alla rätt på grammatikprovet, och brevet är inlämnat.",
+  "Franska: du skrev efter provet vad som gick bra och vad du vill göra annorlunda.",
   "Inga uppgifter saknas i Classroom."
  ],
  "veckans_teknik": {
-  "titel": "Säg det högt",
-  "text": "Språk lär man sig genom att använda dem. Säg verbformerna och meningarna högt i stället för att bara läsa dem. Börja med je, tu, il, elle och fortsätt med nous, vous, ils. Säg sedan en mening och byt ut ordet mot le, la eller les.",
+  "titel": "Orsak och följd",
+  "text": "I historia handlar många frågor om varför något hände och vad det ledde till. Rita en enkel kedja: orsak → händelse → följd. Gör en för franska revolutionen, en för amerikanska frihetskriget och en för industrialismen.",
   "extra": [
-   "Spela in dig själv när du läser texten i 2c och lyssna. Du hör själv vad som låter fel.",
-   "Gemini-knappen på provkortet kopierar en prompt för ett samtal på franska. Kör den med mikrofonen eller Live och be om att få bli förhörd.",
-   "Ordningstalen: räkna upp vilka som kom först, andra och tredje i något du har sett, på franska."
+   "Förklara ett område högt på två minuter för någon hemma, utan papper.",
+   "Ha med ett årtal och ett namn i varje förklaring, till exempel 1789 och Ludvig XVI.",
+   "Säg \"det ledde till att …\" när du svarar. Då blir svaret utvecklat."
   ]
  },
  "notebooklm_tips": {
@@ -1038,12 +741,12 @@
     "text": "Här är frågorna jag svarade fel på förra gången: [klistra in]. Gör nya frågor om samma saker, men formulerade på ett annat sätt."
    },
    {
-    "titel": "Verbförhör",
-    "text": "Förhör mig på pouvoir, vouloir och finir i presens. Säg en person (t.ex. nous) och ett verb, jag svarar, och du rättar direkt. Blanda ordningen och ta om de jag missar."
+    "titel": "Orsak och följd",
+    "text": "Gör en tabell med orsaker och följder för franska revolutionen, amerikanska frihetskriget och industrialismen, men lämna rutorna tomma. Jag fyller i en ruta i taget och du rättar mot källan."
    },
    {
-    "titel": "Ordklassjakt",
-    "text": "Skriv en mening på 8–10 ord. Jag säger vilken ordklass varje ord är. Rätta mig och förklara de jag missar. Gör fem meningar som blir svårare och svårare."
+    "titel": "Tidslinje",
+    "text": "Ta de viktigaste årtalen och händelserna i källan och blanda ordningen. Jag sorterar dem i rätt ordning och säger vad som hände. Rätta mig och ta om det jag missar."
    }
   ],
   "extra": [
@@ -1088,8 +791,8 @@
  "ovriga": [
   {
    "amne": "Svenska",
-   "vad": "Skriv ett brev (brev till en ny elev): inlämning fre 11/12. Nytt material Skapa egna ord (paruppgift) utan datum. Argumenterande text och Gruppuppgift svenska författare har inget datum.",
-   "url": "https://classroom.google.com/c/MTYyNzE3MDM3NTUy/a/MTYyODgzNDY5MDg5/details"
+   "vad": "Brevet är inlämnat. Materialet Skapa egna ord (paruppgift), Argumenterande text och Gruppuppgift svenska författare har inget datum.",
+   "url": "https://classroom.google.com/c/MTYyNzE3MDM3NTUy"
   },
   {
    "amne": "Engelska",
@@ -1097,24 +800,28 @@
    "url": "https://classroom.google.com/c/MTYyNzE3MjgzNTA5/m/MjU2MzU4MzM1MDg/details"
   },
   {
-   "amne": "SO",
-   "vad": "Grupparbete om 1700- och 1800-talet, du har Franska revolutionen. Nytt 1/12: instuderingsfrågor med svar om franska revolutionen, amerikanska frihetskriget och industrialismen. Inget datum utsatt.",
-   "url": "https://classroom.google.com/c/MTYyNTg2OTMwMDIy/p/MTYyODc3MjM5Mzg5/details"
+   "amne": "Franska",
+   "vad": "Betygsprat tor 17/12 enligt planeringen. Kapitel 3a börjar v. 3 (vecka med mån 18/1).",
+   "url": "https://classroom.google.com/c/NzAzODg1NjQxMTY0/m/ODcyMjEzOTcwNzE4/details"
   },
   {
    "amne": "Hemkunskap",
-   "vad": "Grupp 1 har hemkunskap tis 15/12 enligt klasskalendern.",
+   "vad": "Grupp 1 tis 15/12 enligt klasskalendern, men Edlevo visar ingen lektion. Kost och hälsa – en utmaning saknar datum.",
    "url": "https://classroom.google.com/c/NjUzMjEzMjg0ODU0"
   }
  ],
  "fragor": [
   {
-   "amne": "Svenska",
-   "fraga": "Fråga 15–18 i instuderingsfrågorna handlar om interjektioner och stor bokstav efter vissa tecken. Menas skiljetecken (punkt, frågetecken, utropstecken)?"
+   "amne": "SO",
+   "fraga": "Klasskalendern säger SO-prov ons 16/12. Är det instuderingsfrågorna från 1/12 som gäller (franska revolutionen, amerikanska frihetskriget, industrialismen och Sverige)? När ska grupparbetet om Franska revolutionen vara klart?"
   },
   {
-   "amne": "Franska",
-   "fraga": "Klasskalendern och planeringen säger prov på kapitel 2 mån 7/12. Blir det en muntlig del, och ingår ordningstalen?"
+   "amne": "Hemkunskap",
+   "fraga": "Klasskalendern säger hemkunskap grupp 1 tis 15/12, men Edlevo visar ingen hemkunskapslektion. Blir det hemkunskap?"
+  },
+  {
+   "amne": "Mentor",
+   "fraga": "Infobrevet sa mentorsdag tor 17/12 och julavslutning 8.20–12.20 fre 18/12, men Edlevo visar vanligt schema båda dagarna. Vilka tider gäller?"
   },
   {
    "amne": "Fysik/teknik",
@@ -1123,10 +830,6 @@
   {
    "amne": "Hemkunskap/idrott",
    "fraga": "Ska \"Kost och hälsa – en utmaning\" och \"Introduktion till konditionstema\" göras? De saknar datum i Classroom."
-  },
-  {
-   "amne": "SO",
-   "fraga": "Instuderingsfrågorna med svar (1/12) om franska revolutionen, amerikanska frihetskriget och industrialismen: blir det ett prov, och när? När ska grupparbetet om Franska revolutionen vara klart?"
   },
   {
    "amne": "Engelska",
